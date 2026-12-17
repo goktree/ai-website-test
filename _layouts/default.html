@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: 'en' }}">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="preload" href="/fonts/google-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="icon" type="image/png" sizes="48x48" href="/img/favicon-48.png">
+	<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+	{% seo %}
+	<link rel="stylesheet" href="/css/fonts.css">
+	<link rel="stylesheet" href="/css/reset.css">
+	<link rel="stylesheet" href="/css/main.css">
+</head>
+<body>
+
+	{% include header.html %}
+
+	<main{% if page.main_class %} class="{{ page.main_class }}"{% endif %}>
+		{{ content }}
+	</main>
+
+	<footer>
+		<a href="/">GOK Tree</a> &copy; {{ site.time | date: "%Y" }}
+	</footer>
+
+</body>
+</html>

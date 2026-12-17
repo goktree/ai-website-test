@@ -1,0 +1,15 @@
+<header>
+	<div class="logo">
+		<a href="/">
+			<img src="/img/logo-header.webp" alt="" width="50" height="40">
+			GOK Tree
+		</a>
+	</div>
+	<nav aria-label="Main">
+		<ul>
+			{% for item in site.data.nav %}
+			<li><a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+			{% endfor %}
+		</ul>
+	</nav>
+</header>
